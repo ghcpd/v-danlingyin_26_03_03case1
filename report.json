@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "total_missing_docs": 1,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "feature": "Public API documentation",
+      "code_file": "connectionPool.ts",
+      "severity": "High",
+      "description": "README.md lacked any documentation for the exported functions, interfaces and configuration parameters.",
+      "reference": "README.md"
+    }
+  ]
+}
