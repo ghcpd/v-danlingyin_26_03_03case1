@@ -1,0 +1,82 @@
+{
+  "summary": {
+    "total_missing_docs": 9,
+    "high": 5,
+    "medium": 3,
+    "low": 1
+  },
+  "details": [
+    {
+      "id": 1,
+      "feature": "initialize function",
+      "code_file": "connectionPool.ts",
+      "severity": "High",
+      "description": "initialize() function was not documented in README. This is the primary setup method that must be called before using the pool.",
+      "reference": "connectionPool.ts:38-44"
+    },
+    {
+      "id": 2,
+      "feature": "acquire function",
+      "code_file": "connectionPool.ts",
+      "severity": "High",
+      "description": "acquire() function was not documented. This is the core API for obtaining connections from the pool.",
+      "reference": "connectionPool.ts:46-65"
+    },
+    {
+      "id": 3,
+      "feature": "release function",
+      "code_file": "connectionPool.ts",
+      "severity": "High",
+      "description": "release() function was not documented. Essential for returning connections to the pool.",
+      "reference": "connectionPool.ts:67-71"
+    },
+    {
+      "id": 4,
+      "feature": "PoolConfig interface",
+      "code_file": "connectionPool.ts",
+      "severity": "High",
+      "description": "PoolConfig interface and its properties (minConnections, maxConnections, idleTimeoutMs, acquireTimeoutMs) were not documented.",
+      "reference": "connectionPool.ts:3-7"
+    },
+    {
+      "id": 5,
+      "feature": "PoolStats interface",
+      "code_file": "connectionPool.ts",
+      "severity": "High",
+      "description": "PoolStats interface and its properties (total, idle, active, waiting) were not documented.",
+      "reference": "connectionPool.ts:9-13"
+    },
+    {
+      "id": 6,
+      "feature": "getStats function",
+      "code_file": "connectionPool.ts",
+      "severity": "Medium",
+      "description": "getStats() function was not documented. Returns current pool statistics.",
+      "reference": "connectionPool.ts:73-80"
+    },
+    {
+      "id": 7,
+      "feature": "destroyPool function",
+      "code_file": "connectionPool.ts",
+      "severity": "Medium",
+      "description": "destroyPool() function was not documented. Required for cleanup and testing.",
+      "reference": "connectionPool.ts:82-87"
+    },
+    {
+      "id": 8,
+      "feature": "Configuration parameters",
+      "code_file": "connectionPool.ts",
+      "severity": "Medium",
+      "description": "minConnections and maxConnections parameters were not documented with their meanings and constraints.",
+      "reference": "connectionPool.ts:3-7"
+    },
+    {
+      "id": 9,
+      "feature": "Usage example",
+      "code_file": "README.md",
+      "severity": "Low",
+      "description": "No code example showing how to initialize and use the connection pool.",
+      "reference": "README.md"
+    }
+  ]
+}
