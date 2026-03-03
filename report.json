@@ -1,0 +1,66 @@
+{
+  "summary": {
+    "total_missing_docs": 7,
+    "high": 3,
+    "medium": 2,
+    "low": 2
+  },
+  "details": [
+    {
+      "id": 1,
+      "feature": "initialize",
+      "code_file": "connectionPool.ts",
+      "severity": "High",
+      "description": "The initialize function is exported but not documented in README.md. It configures the pool with a PoolConfig object and pre-creates minConnections connections.",
+      "reference": "connectionPool.ts:initialize(cfg: PoolConfig): void"
+    },
+    {
+      "id": 2,
+      "feature": "acquire",
+      "code_file": "connectionPool.ts",
+      "severity": "High",
+      "description": "The acquire function is exported but not documented in README.md. It retrieves an idle connection or creates a new one if capacity allows, returning null when exhausted.",
+      "reference": "connectionPool.ts:acquire(): Connection | null"
+    },
+    {
+      "id": 3,
+      "feature": "release",
+      "code_file": "connectionPool.ts",
+      "severity": "High",
+      "description": "The release function is exported but not documented in README.md. It returns a connection to the pool by its ID.",
+      "reference": "connectionPool.ts:release(connectionId: string): void"
+    },
+    {
+      "id": 4,
+      "feature": "getStats",
+      "code_file": "connectionPool.ts",
+      "severity": "Medium",
+      "description": "The getStats function is exported but not documented in README.md. It returns a PoolStats snapshot with total, idle, active, and waiting counts.",
+      "reference": "connectionPool.ts:getStats(): PoolStats"
+    },
+    {
+      "id": 5,
+      "feature": "destroyPool",
+      "code_file": "connectionPool.ts",
+      "severity": "Medium",
+      "description": "The destroyPool function is exported but not documented in README.md. It tears down the pool and resets all internal state.",
+      "reference": "connectionPool.ts:destroyPool(): void"
+    },
+    {
+      "id": 6,
+      "feature": "PoolConfig",
+      "code_file": "connectionPool.ts",
+      "severity": "Low",
+      "description": "The PoolConfig interface is exported but not documented in README.md. It defines minConnections, maxConnections, idleTimeoutMs, and acquireTimeoutMs.",
+      "reference": "connectionPool.ts:export interface PoolConfig"
+    },
+    {
+      "id": 7,
+      "feature": "PoolStats",
+      "code_file": "connectionPool.ts",
+      "severity": "Low",
+      "description": "The PoolStats interface is exported but not documented in README.md. It defines total, idle, active, and waiting fields.",
+      "reference": "connectionPool.ts:export interface PoolStats"
+    }
+  ]
+}
